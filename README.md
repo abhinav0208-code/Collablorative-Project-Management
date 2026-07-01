@@ -1,5 +1,5 @@
-# Collablorative-Project-Management
-Collaborative Project Management System is a web-based platform that enables teams to manage projects, assign tasks, collaborate in real time, and track project progress.
+# TeamFlow
+TeamFlow is a collaborative project management system is a web-based platform that enables teams to manage projects, assign tasks, collaborate in real time, and track project progress.
 
 This project is being built to learn enterprise application development using ASP.NET Core while gradually evolving from a modular monolith into a microservices architecture.
 
